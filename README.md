@@ -3,6 +3,7 @@ A comprehensive Healthcare Provider Dashboard analyzing patient billing, treatme
 
 ## 📌 Project Overview
 This repository contains an interactive **Power BI** project focused on Healthcare Provider Analytics. The solution is streamlined into a single, comprehensive "Dashboard" tab that allows stakeholders to quickly analyze financial KPIs, patient demographics, and departmental performance. 
+![Healthcare Dashboard Preview](Healthcare%20Dashboard%20Image.png)
 
 By transforming raw healthcare records into a structured data model, this project provides a clear view of where revenue is generated and how care is distributed across different service types and procedures.
 
