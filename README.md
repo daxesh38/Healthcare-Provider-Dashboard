@@ -1,4 +1,7 @@
 # Healthcare-Provider-Dashboard
+
+**[🌐 View Live Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiNWZlMTRiZTQtODliNy00ODg4LTlhYzItNmQyNTU0OTU0MmVlIiwidCI6IjY2ZGNhNGQyLTU0ZDktNDhiOC1hZDFhLTliOWUwNmRiMGQ5MCJ9)** | 📊 **[Download .pbix File](Healthcare%20Dashboard.pbix)**
+
 A comprehensive Healthcare Provider Dashboard analyzing patient billing, treatment costs, and departmental revenue.
 
 ## 📌 Project Overview
@@ -27,6 +30,11 @@ At a glance, the dashboard tracks the most critical financial metrics and their 
 Users can interact with the report by slicing the data across different dimensions:
 * **Demographics:** Filter insights by patient race/ethnicity (Asian, Black, Hispanic, White, Other).
 * **Timeframe:** Toggle between reporting years (2024 vs. 2025) to analyze year-over-year trends.
+
+## 🧱 Data Modeling & Architecture
+The project utilizes a robust star schema data model connecting fact tables and dimension tables to ensure high-performance cross-filtering and accurate reporting.
+
+![Data Modeling](Data%20Modeling.png)
 
 ## 🛠️ Technical Stack & Development
 This project showcases a complete data workflow, from raw data to final visualization:
